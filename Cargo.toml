@@ -1,0 +1,10 @@
+[package]
+name = "atto-secret-broker"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+ring = "0.17"
+zeroize = "1"
+
